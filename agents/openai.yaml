@@ -1,0 +1,4 @@
+interface:
+  display_name: "播客四端封面"
+  short_description: "制作四端播客封面，保留真人面部特征和原版 Logo，附 120～150 字的微信社群文案"
+  default_prompt: "用 $podcast-cover-kit 制作本期四端封面，并根据标题和逐字稿写一条 120～150 字的微信社群推广文案。有真人参考图时，保持面部特征不变，可自然调整姿势。"
