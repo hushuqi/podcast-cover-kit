@@ -1,0 +1,28 @@
+#!/bin/sh
+# The Swift path has no Python dependency.
+set -eu
+base=$(CDPATH='' cd -P "$(dirname "$0")" && pwd)
+engine=${PODCAST_COVER_ENGINE:-auto}
+case "$engine" in
+    auto|swift|python) ;;
+    *) echo 'PODCAST_COVER_ENGINE: auto, swift, python' >&2; exit 2 ;;
+esac
+if [ "$engine" != python ] && [ "$(uname -s)" = Darwin ] &&
+    command -v swift >/dev/null 2>&1 && xcrun --find swift >/dev/null 2>&1 &&
+    swift --version >/dev/null 2>&1; then
+    case "${1:-}" in
+        --backend) echo swift; exit 0 ;;
+        --analyze|--study)
+            if [ "$1" = --analyze ]; then shift; fi
+            exec swift "$base/analyze.swift" "$@" ;;
+        *) exec swift "$base/export.swift" "$@" ;;
+    esac
+fi
+if [ "$engine" = swift ]; then
+    echo '需要 macOS 和可用的 Swift 工具链。' >&2; exit 1
+fi
+if ! command -v python3 >/dev/null 2>&1; then
+    echo '请安装 Python 3.10+，并使用 scripts/requirements.txt 安装依赖。' >&2; exit 1
+fi
+PODCAST_COVER_ENGINE=python; export PODCAST_COVER_ENGINE
+exec python3 -X utf8 "$base/cover.py" "$@"

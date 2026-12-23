@@ -1,0 +1,80 @@
+[
+  {
+    "version": 2,
+    "preset": "科技杂志",
+    "direction": "用一个放大的技术物件表现本期矛盾，配一个小人物交代尺度。深黑细颗粒、冷暖轮廓光。方竖版上图下字，下方留黑，横版主体在右。",
+    "focusScale": 2.5,
+    "colors": {"background": "#0B0D11", "keyword": "#CCFF00", "subtitle": "#FFFCF4", "title": "#FFFCF4"},
+    "layouts": {
+      "square": {"align": "left", "logoBox": [58, 48, 176, 156], "textBox": [66, 951, 1378, 500]},
+      "bili": {"align": "left", "logoBox": [60, 40, 118, 118], "textBox": [60, 182, 645, 455]},
+      "channels": {"align": "left", "logoBox": [60, 50, 175, 175], "textBox": [64, 815, 1150, 580]},
+      "wechat": {"align": "left", "logoBox": [34, 19, 70, 70], "textBox": [34, 105, 452, 240]}
+    }
+  },
+  {
+    "version": 2,
+    "preset": "新闻纪实",
+    "direction": "把当事人的处境放回现场，纪实环境、纸张拼贴、炭黑与朱红。避免杜撰事实或人物。方竖版画面在下，上方留暗。",
+    "focusScale": 1.65,
+    "colors": {"background": "#101720", "keyword": "#FF503D", "subtitle": "#FFF7E8", "title": "#FFF7E8"},
+    "layouts": {
+      "square": {"align": "center", "logoBox": [670, 40, 160, 142], "textBox": [82, 242, 1336, 476]},
+      "bili": {"align": "left", "logoBox": [60, 40, 118, 118], "textBox": [60, 182, 645, 455]},
+      "channels": {"align": "left", "logoBox": [72, 50, 175, 175], "textBox": [72, 257, 1096, 575]},
+      "wechat": {"align": "left", "logoBox": [34, 19, 70, 70], "textBox": [34, 105, 452, 240]}
+    }
+  },
+  {
+    "version": 2,
+    "preset": "趣味插画",
+    "direction": "把本期物件变成有意外功能的道具，以动作表现矛盾。暖米色旧书纸、炭黑与朱红，少量湖蓝带出运动。方竖版主体在下，上方留浅，横版主体在右。",
+    "focusScale": 2.33,
+    "colors": {"background": "#FFEDD6", "keyword": "#BE100C", "subtitle": "#0B0907", "title": "#0B0907"},
+    "layouts": {
+      "square": {"align": "left", "logoBox": [62, 34, 128, 128], "textBox": [62, 186, 1380, 485]},
+      "bili": {"align": "left", "logoBox": [60, 40, 118, 118], "textBox": [60, 182, 645, 455]},
+      "channels": {"align": "left", "logoBox": [72, 50, 175, 175], "textBox": [72, 257, 1096, 575]},
+      "wechat": {"align": "left", "logoBox": [34, 19, 70, 70], "textBox": [34, 105, 452, 240]}
+    }
+  },
+  {
+    "version": 2,
+    "preset": "视频播客",
+    "direction": "用本期真实现场与对谈关系，灯光呼应关键词。横版人物靠右，方竖版人物在上。无人物原图时只用与本期有关的道具，不虚构嘉宾。下方留暗。",
+    "focusScale": 1.45,
+    "colors": {"background": "#10111A", "keyword": "#FFCE42", "subtitle": "#FFFAED", "title": "#FFFFFF"},
+    "layouts": {
+      "square": {"align": "center", "logoBox": [1280, 42, 168, 156], "textBox": [64, 906, 1372, 542]},
+      "bili": {"align": "left", "logoBox": [60, 40, 118, 118], "textBox": [60, 182, 645, 455]},
+      "channels": {"align": "left", "logoBox": [68, 50, 171, 171], "textBox": [68, 808, 1090, 535]},
+      "wechat": {"align": "left", "logoBox": [34, 19, 70, 70], "textBox": [34, 105, 452, 240]}
+    }
+  },
+  {
+    "version": 2,
+    "preset": "极简高级",
+    "direction": "把本期一个关键物件拍成微距静物，用材质和尺度变化制造反差，墨蓝留白配浅青高光。方竖版文字在上，横版主体在右。",
+    "focusScale": 1.94,
+    "colors": {"background": "#031125", "keyword": "#56F0F3", "subtitle": "#F7FBFF", "title": "#F7FBFF"},
+    "layouts": {
+      "square": {"align": "left", "logoBox": [1284, 56, 161, 145], "textBox": [76, 56, 1162, 484]},
+      "bili": {"align": "left", "logoBox": [60, 40, 118, 118], "textBox": [60, 182, 645, 455]},
+      "channels": {"align": "left", "logoBox": [92, 69, 148, 148], "textBox": [92, 286, 1035, 477]},
+      "wechat": {"align": "left", "logoBox": [34, 19, 70, 70], "textBox": [34, 105, 452, 240]}
+    }
+  },
+  {
+    "version": 2,
+    "preset": "电影海报",
+    "direction": "对立的红蓝光、压迫性的尺度反差。以人物和事件的空间关系制造悬念。方竖版人物在上，下方留暗，横版主景在右。",
+    "focusScale": 2.04,
+    "colors": {"background": "#041128", "keyword": "#36E9FF", "subtitle": "#FFF8ED", "title": "#FFF8ED"},
+    "layouts": {
+      "square": {"align": "center", "logoBox": [55, 44, 152, 139], "textBox": [58, 925, 1384, 519]},
+      "bili": {"align": "left", "logoBox": [61, 48, 116, 116], "textBox": [65, 200, 653, 410]},
+      "channels": {"align": "center", "logoBox": [954, 53, 170, 170], "textBox": [72, 830, 1076, 540]},
+      "wechat": {"align": "left", "logoBox": [34, 19, 70, 70], "textBox": [34, 105, 452, 240]}
+    }
+  }
+]
